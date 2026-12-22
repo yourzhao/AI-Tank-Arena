@@ -1,0 +1,10 @@
+node_modules/
+*.log
+test-results/
+/试赛-*.csv
+/试赛-*.json
+/锦标赛-*.csv
+/锦标赛-*.json
+/*.zip
+.env
+.env.*
